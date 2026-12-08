@@ -1,44 +1,65 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Andrea%20Baldo&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineering%20Manager%20%C2%B7%20Barcelona&descAlignY=60&descSize=20&animation=fadeIn" width="100%" alt="Andrea Baldo" />
 
-<div id="header" align="center">
-    <img src="https://media.giphy.com/media/1WL1H6mFOtcKmiwEqv/giphy.gif" />
-</div>
+<p align="center">
+  <a href="https://github.com/andrixb">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=800&color=4FC3F7&center=true&vCenter=true&width=620&lines=Engineering+Manager+%F0%9F%A7%AD;Front-end+side+of+the+force+(usually)+%E2%9A%94%EF%B8%8F;Building+teams+that+build+great+products;React+%C2%B7+TypeScript+%C2%B7+Node.js" alt="Typing intro" />
+  </a>
+</p>
 
-<div id="greetings" align="left">
-    <h2>Hi there 👋</h2>
-<!--     <p>
-    Being a creative mind, I love building things up while enjoying the ride.
-    </p> -->
-      <p align="center"> 📫 How to reach me: <br /> <br /> <a href="https://www.linkedin.com/in/andreabaldo/"> <img src="https://img.shields.io/badge/LinkedIn-andbaldo-blue?style=flat&logo=Linkedin&logoColor=white" /></a></p>
-    <p></p> 
-    <br /><br />
-    <p align="center">Certified SAFe Agilist and Scrum Master. <br /><br />
-            <img src="https://images.credly.com/size/680x680/images/969ca68c-6793-4ebc-b35a-1d2663ad3c26/cert_mark_SA_badge_large_300px.png" width="60" height="60" />
-            <img src="https://images.credly.com/images/21d4f3ab-bf8a-4fc7-9bf5-432729fa558d/linkedin_thumb_BADGES_FINAL_PSM-II_600.png" width="120" height="60" />&nbsp;
-    </p>
-    <br />
-</div>
-<br />
-<br />
-    
-### :hammer_and_wrench: Languages and Tools :
+<p align="center">
+  <a href="https://www.linkedin.com/in/andreabaldo/"><img src="https://img.shields.io/badge/LinkedIn-andreabaldo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <img src="https://img.shields.io/badge/Based%20in-Barcelona-E63946?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Barcelona" />
+  <img src="https://komarev.com/ghpvc/?username=andrixb&style=for-the-badge&color=2c5364&label=Profile+views" alt="Profile views" />
+</p>
 
-<img src="https://github.com/devicons/devicon/blob/master/icons/react/react-original-wordmark.svg" title="React" alt="React" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/redux/redux-original.svg" title="Redux" alt="Redux " width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/typescript/typescript-original.svg" title="TypeScript" alt="TypeScript" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" title="JavaScript" alt="JavaScript" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/css3/css3-plain-wordmark.svg"  title="CSS3" alt="CSS" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg" title="HTML5" alt="HTML" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/materialui/materialui-original.svg" title="Material UI" alt="Material UI" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/storybook/storybook-original.svg" title="Storybook" alt="Storybook " width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/d3js/d3js-original.svg" title="D3js" alt="D3js " width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/docker/docker-original.svg" title="Docker" alt="Docker " width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/express/express-original.svg" title="Express" alt="Express " width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/jira/jira-original.svg" title="Jira" alt="Jira " width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/mongodb/mongodb-original.svg" title="MongoDB" alt="MongoDB " width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/python/python-original.svg" title="Python" alt="Python " width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/firebase/firebase-plain-wordmark.svg" title="Firebase" alt="Firebase" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/gatsby/gatsby-original.svg" title="Gatsby"  alt="Gatsby" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/mysql/mysql-original-wordmark.svg" title="MySQL"  alt="MySQL" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/nodejs/nodejs-original-wordmark.svg" title="NodeJS" alt="NodeJS" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" title="AWS" alt="AWS" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original-wordmark.svg" title="Git" alt="Git" width="40" height="40"/>
+---
+
+### 👋 About me
+
+```ts
+const andrea = {
+  role:      "Software Engineering Manager",
+  location:  "Barcelona 🇪🇸",
+  focus:     ["Front-end architecture", "Team growth", "Agile delivery"],
+  certified: ["SAFe Agilist", "Professional Scrum Master II"],
+  motto:     "Build things up and enjoy the ride.",
+};
+```
+
+- 🧭 I lead engineering teams and still enjoy shipping code
+- ⚛️ Most at home in the React / TypeScript ecosystem
+- 🧩 Interested in design systems, data viz and developer experience
+- 📫 The best way to reach me is [LinkedIn](https://www.linkedin.com/in/andreabaldo/)
+
+### 🛠️ Tech stack
+
+<p align="center">
+  <b>Front-end</b><br/><br/>
+  <img src="https://skillicons.dev/icons?i=react,redux,ts,js,html,css,materialui,storybook,d3,gatsby&perline=10" alt="Front-end stack" />
+</p>
+
+<p align="center">
+  <b>Back-end & data</b><br/><br/>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,py,mongodb,mysql,firebase&perline=10" alt="Back-end stack" />
+</p>
+
+<p align="center">
+  <b>Cloud & tooling</b><br/><br/>
+  <img src="https://skillicons.dev/icons?i=aws,docker,git,jira&perline=10" alt="Tooling" />
+</p>
+
+### 🏅 Certifications
+
+<p align="center">
+  <img src="https://images.credly.com/size/680x680/images/969ca68c-6793-4ebc-b35a-1d2663ad3c26/cert_mark_SA_badge_large_300px.png" height="90" alt="SAFe Agilist" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://images.credly.com/images/21d4f3ab-bf8a-4fc7-9bf5-432729fa558d/linkedin_thumb_BADGES_FINAL_PSM-II_600.png" height="90" alt="Professional Scrum Master II" />
+</p>
+
+### 🔥 GitHub streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=andrixb&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub streak" />
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=120&section=footer" width="100%" alt="" />
