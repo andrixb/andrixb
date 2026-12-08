@@ -70,8 +70,9 @@ const andrea = {
 ### 🏅 Certifications
 
 <p align="center">
-  <img src="https://img.shields.io/badge/SAFe-Certified%20Agilist-C7246B?style=for-the-badge&labelColor=1B0A2E" alt="SAFe Agilist" />
-  <img src="https://img.shields.io/badge/Scrum.org-PSM%20I-FF9F1C?style=for-the-badge&labelColor=1B0A2E" alt="Professional Scrum Master I" />
+  <img src="https://images.credly.com/size/680x680/images/969ca68c-6793-4ebc-b35a-1d2663ad3c26/cert_mark_SA_badge_large_300px.png" height="110" alt="SAFe Agilist" title="SAFe Agilist" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://static.scrum.org/web/badges/badge-psmi.svg" height="110" alt="Professional Scrum Master I" title="Professional Scrum Master I" />
 </p>
 
 ### 🔥 GitHub streak
